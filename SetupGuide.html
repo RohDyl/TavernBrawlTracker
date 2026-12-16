@@ -1,5 +1,5 @@
 
-<html data-type="html" data-identifier="b7a4c9e2-1f6d-4a83-9c25-7e8d3f0a1b6c" data-title="Tavern Brawl — Quick Setup Guide v9.2" data-version="3" width="1200" height="900"><head><title>Tavern Brawl — Quick Setup Guide v9.2</title></head><body>
+<html data-type="html" data-identifier="b7a4c9e2-1f6d-4a83-9c25-7e8d3f0a1b6c" data-title="Tavern Brawl — Quick Setup Guide v9.3" data-version="3" width="1200" height="900"><head><title>Tavern Brawl — Quick Setup Guide v9.3</title></head><body>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;700;900&display=swap');
 *{margin:0;padding:0;box-sizing:border-box;}
@@ -64,16 +64,35 @@ td{padding:4px 9px;color:#111;font-weight:700;font-size:12px;}
 .win{background:#FFD700;border:3px solid #111;border-radius:10px;padding:12px 18px;box-shadow:4px 4px 0 #111;display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:center;}
 .win-item{font-size:12px;font-weight:900;color:#111;text-align:center;}
 .win-pts{font-family:'Bangers',cursive;font-size:24px;color:#111;display:block;line-height:1;}
+
+.mp{background:#FFF8E0;border:3px solid #111;border-radius:10px;overflow:hidden;box-shadow:4px 4px 0 #111;margin-bottom:16px;scroll-margin-top:70px;}
+.mp-head{padding:8px 16px;background:#111;border-bottom:3px solid #FFD700;}
+.mp-head h2{font-family:'Bangers',cursive;font-size:18px;letter-spacing:.08em;color:#FFD700;}
+.mp-body{padding:12px 14px;}
+.mp p,.mp li{font-size:12px;font-weight:700;color:#333;line-height:1.45;}
+.mp a{color:#7a1f8a;}
+.mp ul{padding-left:18px;margin:8px 0 0;}
+.mp li{margin-bottom:4px;}
+.mp li::marker{color:#FF4F8B;}
+.layout-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:10px 0;}
+.setup-fig{background:#fff;border:2px solid #111;border-radius:8px;padding:8px 8px 10px;margin:0;}
+.setup-fig svg{width:100%;height:auto;display:block;}
+.setup-fig figcaption{font-size:12px;font-weight:700;color:#333;line-height:1.4;margin-top:6px;}
+.fig-label{font-family:'Bangers',cursive;letter-spacing:.04em;font-size:14px;font-weight:400;display:block;margin-bottom:2px;color:#111;}
+.seat-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 8px;font-size:11px;font-weight:900;color:#111;}
+.seat-legend > span{display:inline-flex;align-items:center;gap:5px;}
+.swatch{width:12px;height:12px;border:2px solid #111;border-radius:3px;display:inline-block;flex-shrink:0;}
+.swatch-prize{width:12px;height:12px;border:2px solid #111;border-radius:50%;background:#FFD700;display:inline-block;flex-shrink:0;}
 @media print{
   body{background:#fff;padding:0;}
   .doc-header{position:static;}
   .print-btn{display:none;}
-  .intro,.step,.flow,.activation,.cm-box,.win{box-shadow:none;border:1px solid #333;break-inside:avoid;}
+  .intro,.step,.flow,.activation,.cm-box,.win,.mp,.setup-fig{box-shadow:none;border:1px solid #333;break-inside:avoid;}
 }
 </style>
 
 <div class="doc-header">
-  <div><div class="doc-title">🍺 TAVERN BRAWL</div><div class="doc-sub">Quick Setup Guide — v9.2 · Start Playing in 5 Minutes</div></div>
+  <div><div class="doc-title">🍺 TAVERN BRAWL</div><div class="doc-sub">Quick Setup Guide — v9.3 · Start Playing in 5 Minutes</div></div>
   <button class="print-btn" id="printBtn">🖨 Print</button>
 </div>
 
@@ -127,6 +146,43 @@ td{padding:4px 9px;color:#111;font-weight:700;font-size:12px;}
         <div class="step-row"><div class="dot"></div><div>Score points by <strong>claiming Prizes</strong> and <strong>knocking out</strong> enemies.</div></div>
         <div class="step-row"><div class="dot"></div><div>Most points after Turn 4 wins. <strong>Protect your BB</strong> — lose it and you lose your Command Token &amp; archetype bonuses!</div></div>
       </div>
+    </div>
+  </div>
+
+  <div class="mp" id="foursetup">
+    <div class="mp-head"><h2>👥 Four Players — Setup</h2></div>
+    <div class="mp-body">
+      <div class="note note-t">Two players use the steps above. Four players set the table with this block, then use <a href="FullRules.html#fourplayer">Four-Player Games</a> for order, fighting and scoring. Crew building on this page still applies.</div>
+      
+    <div class="layout-pair">
+      <figure class="setup-fig">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 360" role="img" aria-label="Diagram of a 30 inch square table. Default setup: one player on each edge. South, West, North and East deployment zones are the middle 8 inches of each edge and 6 inches deep. Five prize tokens: one at the centre and one in each corner, 5 inches in from both edges." focusable="false"><rect x="20" y="16" width="300" height="300" fill="#FFF8E0"/><rect x="130.0" y="256.0" width="80" height="60" fill="#FF4F8B" stroke="#111" stroke-width="2"/><rect x="20.0" y="126.0" width="60" height="80" fill="#00C8B4" stroke="#111" stroke-width="2"/><rect x="130.0" y="16.0" width="80" height="60" fill="#FFD700" stroke="#111" stroke-width="2"/><rect x="260.0" y="126.0" width="60" height="80" fill="#9B50E0" stroke="#111" stroke-width="2"/><text x="170.0" y="282.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="18" fill="#fff">S</text><text x="170.0" y="298.0" text-anchor="middle" font-family="Nunito, sans-serif" font-size="9" font-weight="800" fill="#fff">SOUTH</text><text x="50.0" y="162.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="18" fill="#111">W</text><text x="50.0" y="178.0" text-anchor="middle" font-family="Nunito, sans-serif" font-size="9" font-weight="800" fill="#111">WEST</text><text x="170.0" y="42.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="18" fill="#111">N</text><text x="170.0" y="58.0" text-anchor="middle" font-family="Nunito, sans-serif" font-size="9" font-weight="800" fill="#111">NORTH</text><text x="290.0" y="162.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="18" fill="#fff">E</text><text x="290.0" y="178.0" text-anchor="middle" font-family="Nunito, sans-serif" font-size="9" font-weight="800" fill="#fff">EAST</text><circle cx="170.0" cy="166.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="170.0" cy="166.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="70.0" cy="266.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="70.0" cy="266.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="270.0" cy="266.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="270.0" cy="266.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="70.0" cy="66.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="70.0" cy="66.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="270.0" cy="66.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="270.0" cy="66.0" r="2.5" fill="#1a0a00" stroke="none"/><rect x="20" y="16" width="300" height="300" fill="none" stroke="#111" stroke-width="3"/><text x="170" y="346" text-anchor="middle" font-family="Nunito, sans-serif" font-size="13" font-weight="800" fill="#111">30&quot; × 30&quot; table</text></svg>
+        <figcaption><span class="fig-label">Default — one player per edge</span>Middle 8" of each edge, 6" deep. Prizes at the centre and 5" in from each corner.</figcaption>
+      </figure>
+      <figure class="setup-fig">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 360" role="img" aria-label="Diagram of a 30 inch square table. Optional corner setup: each player has a quarter-circle deployment zone within 8 inches of one corner, labelled SW, NW, NE and SE. Five prize tokens: one at the centre and one at the middle of each edge, 6 inches in from that edge." focusable="false"><rect x="20" y="16" width="300" height="300" fill="#FFF8E0"/><path d="M 20 236 A 80 80 0 0 1 100 316 L 20 316 Z" fill="#FF4F8B" stroke="#111" stroke-width="2"/><path d="M 100 16 A 80 80 0 0 1 20 96 L 20 16 Z" fill="#00C8B4" stroke="#111" stroke-width="2"/><path d="M 320 96 A 80 80 0 0 1 240 16 L 320 16 Z" fill="#FFD700" stroke="#111" stroke-width="2"/><path d="M 240 316 A 80 80 0 0 1 320 236 L 320 316 Z" fill="#9B50E0" stroke="#111" stroke-width="2"/><text x="56.0" y="280.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="16" fill="#fff">SW</text><text x="56.0" y="52.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="16" fill="#111">NW</text><text x="284.0" y="52.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="16" fill="#111">NE</text><text x="284.0" y="280.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="16" fill="#fff">SE</text><circle cx="170.0" cy="166.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="170.0" cy="166.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="170.0" cy="256.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="170.0" cy="256.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="170.0" cy="76.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="170.0" cy="76.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="80.0" cy="166.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="80.0" cy="166.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="260.0" cy="166.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="260.0" cy="166.0" r="2.5" fill="#1a0a00" stroke="none"/><rect x="20" y="16" width="300" height="300" fill="none" stroke="#111" stroke-width="3"/><text x="170" y="346" text-anchor="middle" font-family="Nunito, sans-serif" font-size="13" font-weight="800" fill="#111">30&quot; × 30&quot; table</text></svg>
+        <figcaption><span class="fig-label">Optional — one player per corner</span>Quarter-circle within 8" of the corner. Prizes at the centre and 6" in from each edge.</figcaption>
+      </figure>
+    </div>
+    
+    <div class="seat-legend" aria-hidden="true">
+      <span><span class="swatch" style="background:#FF4F8B"></span> South / SW</span>
+      <span><span class="swatch" style="background:#00C8B4"></span> West / NW</span>
+      <span><span class="swatch" style="background:#FFD700"></span> North / NE</span>
+      <span><span class="swatch" style="background:#9B50E0"></span> East / SE</span>
+      <span><span class="swatch-prize"></span> Prize Token</span>
+    </div>
+      <ul>
+        <li><strong>Table.</strong> A 30" × 30" square. You can mark a 30" square off on a 36" × 30" table.</li>
+        <li><strong>Components.</strong> 5 Prize Tokens instead of 3, one d20 per player (one per team in 2v2), and about 90 Blood tokens shared, or track Blood on paper.</li>
+        <li><strong>Default.</strong> One player per edge. The zone is the middle 8" of your edge, and 6" deep.</li>
+        <li><strong>Optional corners.</strong> One player per corner. The zone is the quarter-circle within 8" of your corner.</li>
+        <li><strong>Prizes.</strong> Edge start: the centre and the four corners, each corner token 5" in from both edges. Corner start: the centre and the middle of each edge, each edge token 6" in.</li>
+        <li><strong>Clutter.</strong> About 3 pieces per player, with at least 2 in or touching each deployment zone and 1 near each Prize Token.</li>
+        <li><strong>Deal.</strong> Each player builds a squad and draws 5. Everyone rolls a d20 (one per team in 2v2). Highest wins Turn 1 initiative. Reroll ties.</li>
+        <li><strong>Seats.</strong> Each player takes an edge (or a corner). In 2v2, partners take opposite edges (or diagonal corners).</li>
+        <li><strong>Models.</strong> Place them one at a time, clockwise from the initiative holder (in 2v2, from either partner of the team holding initiative). Edge: South → West → North → East. Corner: SW → NW → NE → SE. Skip players who are out.</li>
+      </ul>
     </div>
   </div>
 

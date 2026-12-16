@@ -1,5 +1,5 @@
 
-<html data-type="html" data-identifier="f51e43ee-55fa-4e85-a831-ecc2171d32ac" data-title="Tavern Brawl — Official Rulebook v9.2" data-version="13" width="1200" height="900"><head><title>Tavern Brawl — Official Rulebook v9.2</title></head><body>
+<html data-type="html" data-identifier="f51e43ee-55fa-4e85-a831-ecc2171d32ac" data-title="Tavern Brawl — Official Rulebook v9.3" data-version="13" width="1200" height="900"><head><title>Tavern Brawl — Official Rulebook v9.3</title></head><body>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;700;900&display=swap');
 *{margin:0;padding:0;box-sizing:border-box;}
@@ -160,11 +160,22 @@ td em{color:#555;font-size:13px;font-weight:400;}
 .glossary{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;margin-top:4px;}
 .glossary div{font-size:13px;font-weight:700;color:#1a0a00;line-height:1.4;}
 .glossary strong{font-family:'Bangers',cursive;letter-spacing:.04em;font-weight:400;}
+
+.layout-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:14px 0 6px;}
+.setup-fig{background:#fff;border:3px solid #111;border-radius:10px;padding:10px 10px 12px;margin:0;box-shadow:4px 4px 0 #111;}
+.setup-fig svg{width:100%;height:auto;display:block;}
+.setup-fig figcaption{font-size:13px;font-weight:700;color:#1a0a00;line-height:1.45;margin-top:8px;}
+.fig-label{font-family:'Bangers',cursive;letter-spacing:.06em;font-size:16px;font-weight:400;display:block;margin-bottom:2px;}
+.seat-legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin:4px 0 16px;font-size:12px;font-weight:900;color:#1a0a00;}
+.seat-legend > span{display:inline-flex;align-items:center;gap:6px;}
+.swatch{width:14px;height:14px;border:2px solid #111;border-radius:3px;display:inline-block;flex-shrink:0;}
+.swatch-prize{width:14px;height:14px;border:2px solid #111;border-radius:50%;background:#FFD700;display:inline-block;flex-shrink:0;}
+h3,h4{scroll-margin-top:96px;}
 </style>
 
 <div class="cover">
   <div class="cover-stars">⭐ 🍺 ⭐</div>
-  <div class="cover-eyebrow">Official Rulebook — Second Edition (v9.2)</div>
+  <div class="cover-eyebrow">Official Rulebook — Second Edition (v9.3)</div>
   <h1>TAVERN BRAWL</h1>
   <div class="cover-subtitle">The Impromptu Tabletop Skirmisher</div>
   <div class="cover-rule"></div>
@@ -173,7 +184,7 @@ td em{color:#555;font-size:13px;font-weight:400;}
 
 <nav>
   <span class="nav-brand">🍺 TAVERN BRAWL</span>
-  <a href="#components">Components</a><a href="#squad">Your Squad</a><a href="#setup">Setup</a><a href="#core">Core Rules</a><a href="#turns">Turn Structure</a><a href="#actions">Actions</a><a href="#combat">Combat</a><a href="#bloodied">Bloodied</a><a href="#desperate">Desperate Acts</a><a href="#gear">Gear Cards</a><a href="#bozzas">Big Bozzas</a><a href="#winning">Winning</a><a href="#quickref">Quick Ref</a><a href="#dials">Tuning Dials</a><a href="#changelog">v9.2</a>
+  <a href="#components">Components</a><a href="#squad">Your Squad</a><a href="#setup">Setup</a><a href="#core">Core Rules</a><a href="#turns">Turn Structure</a><a href="#actions">Actions</a><a href="#combat">Combat</a><a href="#bloodied">Bloodied</a><a href="#desperate">Desperate Acts</a><a href="#gear">Gear Cards</a><a href="#bozzas">Big Bozzas</a><a href="#winning">Winning</a><a href="#fourplayer">4 Players</a><a href="#quickref">Quick Ref</a><a href="#dials">Tuning Dials</a><a href="#changelog">v9.3</a>
 </nav>
 
 <div class="rulebook">
@@ -200,7 +211,7 @@ td em{color:#555;font-size:13px;font-weight:400;}
       </div>
       <div>
         <div class="box box-yellow"><div class="box-title">🍺 The Table Is the Terrain</div><p>No terrain pieces needed. Objects on the table count as <strong>Clutter</strong> (Scavenge) and <strong>Cover</strong> (+4 Defence). Make each piece of Clutter at least <strong>1" across</strong>, so "touching Clutter" is fair. Models move around Clutter taller than 1" and may climb over lower Clutter freely.</p><p style="margin-top:6px;">Mark each activation by <strong>placing the spent Order Token beside the model</strong>. Several Scrappers share one reference card, and a Brute may activate twice, so don't rely on rotating a card. Clear those tokens in the Order Phase.</p></div>
-        <div class="box box-teal"><div class="box-title">⏱ Game Duration</div><p>The game lasts <strong>4 turns</strong> or until one squad is fully KO'd.</p></div>
+        <div class="box box-teal"><div class="box-title">⏱ Game Duration</div><p>The game lasts <strong>4 turns</strong> or until one squad (in 2v2: one team) is fully KO'd.</p></div>
         <div class="box box-pink"><div class="box-title">📖 The Three Stats</div><p>Every model has <strong>Skill</strong> (how well it hits), <strong>Blood</strong> (its health), and <strong>Defence</strong> (how well it blocks).</p></div>
       </div>
     </div>
@@ -267,7 +278,7 @@ td em{color:#555;font-size:13px;font-weight:400;}
     <div class="box" style="margin-top:14px;">
       <div class="box-title">📖 Glossary</div>
       <div class="glossary">
-        <div><strong>Turn</strong> — one full round (Order, Action and End Phase) shared by both players. The game lasts 4 turns.</div>
+        <div><strong>Turn</strong> — one full round (Order, Action and End Phase) shared by all players. The game lasts 4 turns.</div>
         <div><strong>Activation</strong> — one model taking its option (Move &amp; Act, Stand Your Ground, Leg It or Shove Through). "This turn" means until the End Phase of the current turn.</div>
         <div><strong>Action</strong> — the one thing you do after moving: a Fist Fight, one Order card, or a BB Active. Leg It and Shove Through have no Action.</div>
         <div><strong>Free / Buff</strong> — one Free Action card per activation, played on top of the Action. It does not cost an Order Token.</div>
@@ -318,7 +329,7 @@ td em{color:#555;font-size:13px;font-weight:400;}
     <div class="phase-block">
       <div class="phase-header phase-header-3"><div class="phase-num">3</div><div class="phase-title">End Phase</div></div>
       <div class="phase-body">
-        <div class="phase-step"><div class="phase-step-dot"></div><div><strong>1. Claim Prize Tokens.</strong> Any unengaged model within 1" of a Prize Token claims it — score <strong>3 points</strong> and remove the token. Measure to the edge of the token. <strong>One model may claim more than one token.</strong> All claims are simultaneous. Engaged models never claim. If <strong>both</strong> players have an unengaged model within 1" of the same Prize Token, it is <strong>contested</strong>: nobody claims it and it stays on the table.</div></div>
+        <div class="phase-step"><div class="phase-step-dot"></div><div><strong>1. Claim Prize Tokens.</strong> Any unengaged model within 1" of a Prize Token claims it — score <strong>3 points</strong> and remove the token. Measure to the edge of the token. <strong>One model may claim more than one token.</strong> All claims are simultaneous. Engaged models never claim. If unengaged models of two or more players (in 2v2: teams) are within 1" of the same Prize Token, it is <strong>contested</strong>: nobody claims it and it stays on the table.</div></div>
         <div class="phase-step"><div class="phase-step-dot"></div><div><strong>2. If this is Turn 4, the game ends — score it</strong> (see Winning). Wipe-outs are checked immediately at any time, not only here.</div></div>
         <div class="phase-step"><div class="phase-step-dot"></div><div><strong>3. Discard down to 7 cards.</strong></div></div>
       </div>
@@ -654,11 +665,124 @@ td em{color:#555;font-size:13px;font-weight:400;}
     </div>
   </div>
 
-  <!-- 13 QUICK REFERENCE -->
-  <div class="section" id="quickref">
+  <!-- 13 FOUR-PLAYER GAMES -->
+  <div class="section" id="fourplayer">
     <div class="section-header"><span class="section-number">13</span><div class="section-rule"></div></div>
+    <h2>Four-Player Games</h2>
+    <p>Four of you can play Tavern Brawl in two ways: <strong>free-for-all</strong>, where every player fights for themselves, or <strong>2v2</strong>, where you play in two teams of two. The game lasts 4 turns, or until only one squad (in 2v2: one team) is left, just as in the two-player game.</p>
+    <p>Everything in this book still applies, except where this section says otherwise. In a free-for-all, <strong>every model that is not in your squad is an enemy</strong>. In 2v2, your partner's models are not enemies (see <a href="#twovtwo">2v2</a> below).</p>
+
+    <h3>🍺 Components</h3>
+    <div class="box box-teal"><p>Everything in Section 01, plus: <strong>5 Prize Tokens</strong> instead of 3, one d20 per player (one per team in 2v2), and about <strong>90 Blood tokens</strong> shared, or track Blood on paper.</p></div>
+
+    <h3>🍺 Setting Up</h3>
+    <h4>Table</h4>
+    <p>Use a <strong>30" × 30" square</strong>. You can mark a 30" square off on a 36" × 30" table.</p>
+    <h4>Deployment zones: one player per edge (default)</h4>
+    <p>Each player takes one edge. Your deployment zone is the middle 8" of your edge, and 6" deep.</p>
+    <h4>Deployment zones: corner start (optional)</h4>
+    <p>If you prefer, each player takes one <strong>corner</strong> instead of an edge. Your deployment zone is the quarter-circle within 8" of your corner.</p>
+    
+    <div class="layout-pair">
+      <figure class="setup-fig">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 360" role="img" aria-label="Diagram of a 30 inch square table. Default setup: one player on each edge. South, West, North and East deployment zones are the middle 8 inches of each edge and 6 inches deep. Five prize tokens: one at the centre and one in each corner, 5 inches in from both edges." focusable="false"><rect x="20" y="16" width="300" height="300" fill="#FFF8E0"/><rect x="130.0" y="256.0" width="80" height="60" fill="#FF4F8B" stroke="#111" stroke-width="2"/><rect x="20.0" y="126.0" width="60" height="80" fill="#00C8B4" stroke="#111" stroke-width="2"/><rect x="130.0" y="16.0" width="80" height="60" fill="#FFD700" stroke="#111" stroke-width="2"/><rect x="260.0" y="126.0" width="60" height="80" fill="#9B50E0" stroke="#111" stroke-width="2"/><text x="170.0" y="282.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="18" fill="#fff">S</text><text x="170.0" y="298.0" text-anchor="middle" font-family="Nunito, sans-serif" font-size="9" font-weight="800" fill="#fff">SOUTH</text><text x="50.0" y="162.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="18" fill="#111">W</text><text x="50.0" y="178.0" text-anchor="middle" font-family="Nunito, sans-serif" font-size="9" font-weight="800" fill="#111">WEST</text><text x="170.0" y="42.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="18" fill="#111">N</text><text x="170.0" y="58.0" text-anchor="middle" font-family="Nunito, sans-serif" font-size="9" font-weight="800" fill="#111">NORTH</text><text x="290.0" y="162.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="18" fill="#fff">E</text><text x="290.0" y="178.0" text-anchor="middle" font-family="Nunito, sans-serif" font-size="9" font-weight="800" fill="#fff">EAST</text><circle cx="170.0" cy="166.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="170.0" cy="166.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="70.0" cy="266.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="70.0" cy="266.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="270.0" cy="266.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="270.0" cy="266.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="70.0" cy="66.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="70.0" cy="66.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="270.0" cy="66.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="270.0" cy="66.0" r="2.5" fill="#1a0a00" stroke="none"/><rect x="20" y="16" width="300" height="300" fill="none" stroke="#111" stroke-width="3"/><text x="170" y="346" text-anchor="middle" font-family="Nunito, sans-serif" font-size="13" font-weight="800" fill="#111">30&quot; × 30&quot; table</text></svg>
+        <figcaption><span class="fig-label">Default — one player per edge</span>Each zone is the middle 8" of that edge, and 6" deep. Prize Tokens: the centre, and each corner 5" in from both edges. Clockwise: South → West → North → East.</figcaption>
+      </figure>
+      <figure class="setup-fig">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 360" role="img" aria-label="Diagram of a 30 inch square table. Optional corner setup: each player has a quarter-circle deployment zone within 8 inches of one corner, labelled SW, NW, NE and SE. Five prize tokens: one at the centre and one at the middle of each edge, 6 inches in from that edge." focusable="false"><rect x="20" y="16" width="300" height="300" fill="#FFF8E0"/><path d="M 20 236 A 80 80 0 0 1 100 316 L 20 316 Z" fill="#FF4F8B" stroke="#111" stroke-width="2"/><path d="M 100 16 A 80 80 0 0 1 20 96 L 20 16 Z" fill="#00C8B4" stroke="#111" stroke-width="2"/><path d="M 320 96 A 80 80 0 0 1 240 16 L 320 16 Z" fill="#FFD700" stroke="#111" stroke-width="2"/><path d="M 240 316 A 80 80 0 0 1 320 236 L 320 316 Z" fill="#9B50E0" stroke="#111" stroke-width="2"/><text x="56.0" y="280.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="16" fill="#fff">SW</text><text x="56.0" y="52.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="16" fill="#111">NW</text><text x="284.0" y="52.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="16" fill="#111">NE</text><text x="284.0" y="280.0" text-anchor="middle" dominant-baseline="middle" font-family="Bangers, cursive" font-size="16" fill="#fff">SE</text><circle cx="170.0" cy="166.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="170.0" cy="166.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="170.0" cy="256.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="170.0" cy="256.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="170.0" cy="76.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="170.0" cy="76.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="80.0" cy="166.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="80.0" cy="166.0" r="2.5" fill="#1a0a00" stroke="none"/><circle cx="260.0" cy="166.0" r="8" fill="#FFD700" stroke="#111" stroke-width="2"/><circle cx="260.0" cy="166.0" r="2.5" fill="#1a0a00" stroke="none"/><rect x="20" y="16" width="300" height="300" fill="none" stroke="#111" stroke-width="3"/><text x="170" y="346" text-anchor="middle" font-family="Nunito, sans-serif" font-size="13" font-weight="800" fill="#111">30&quot; × 30&quot; table</text></svg>
+        <figcaption><span class="fig-label">Optional — one player per corner</span>Each zone is the quarter-circle within 8" of that corner. Prize Tokens: the centre, and the middle of each edge, 6" in. Clockwise: SW → NW → NE → SE.</figcaption>
+      </figure>
+    </div>
+    
+    <div class="seat-legend" aria-hidden="true">
+      <span><span class="swatch" style="background:#FF4F8B"></span> South / SW</span>
+      <span><span class="swatch" style="background:#00C8B4"></span> West / NW</span>
+      <span><span class="swatch" style="background:#FFD700"></span> North / NE</span>
+      <span><span class="swatch" style="background:#9B50E0"></span> East / SE</span>
+      <span><span class="swatch-prize"></span> Prize Token</span>
+    </div>
+    <h4>Prize Tokens</h4>
+    <p>Place 5 Prize Tokens.</p>
+    <ul>
+      <li><strong>Edge start:</strong> the centre of the table and the four corners, each corner token 5" in from both of its edges.</li>
+      <li><strong>Corner start:</strong> the centre of the table and the middle of each edge, each edge token 6" in from its edge.</li>
+    </ul>
+    <h4>Clutter</h4>
+    <p>Spread Clutter around the table as usual. A guide: about 3 pieces per player, with at least 2 in or touching each deployment zone and 1 near each Prize Token.</p>
+    <h4>Setup order</h4>
+    <div class="phase-block"><div class="phase-body">
+      <div class="phase-step"><div class="phase-step-dot"></div><div><strong>1.</strong> Place the 5 Prize Tokens as above.</div></div>
+      <div class="phase-step"><div class="phase-step-dot"></div><div><strong>2.</strong> Everyone builds a squad as in Section 02 and draws an opening hand of 5.</div></div>
+      <div class="phase-step"><div class="phase-step-dot"></div><div><strong>3.</strong> Everyone rolls a d20 (one per team in 2v2). Highest wins Turn 1 initiative. Reroll ties.</div></div>
+      <div class="phase-step"><div class="phase-step-dot"></div><div><strong>4.</strong> Each player takes an edge (or a corner). In 2v2, partners take opposite edges (or diagonal corners).</div></div>
+      <div class="phase-step"><div class="phase-step-dot"></div><div><strong>5.</strong> Place models one at a time, <strong>going clockwise from the initiative holder</strong> (in 2v2, from either partner of the team holding initiative).</div></div>
+    </div></div>
+    <div class="box box-teal"><div class="box-title">🔄 Clockwise</div><p>Seats go clockwise around the table. Edge start: South → West → North → East. Corner start: SW → NW → NE → SE. Whenever this section says "clockwise", start from the player named and follow that order, skipping players who are out.</p></div>
+
+    <h3>💰 Order Phase: Tip the Barman</h3>
+    <div class="box box-yellow"><p>Order Tokens, Command Tokens and card draw are unchanged. From Turn 2, each player may bid one card face down, or bid nothing. Reveal together. <strong>Tip values rank 10c &lt; 20c &lt; 50c &lt; R1 &lt; R2.</strong> The highest tip wins; if only one player bids, that player wins. All bid cards are discarded.</p></div>
+    <ul>
+      <li><strong>No bids:</strong> the current holder keeps initiative.</li>
+      <li><strong>Tie:</strong> among the tied players, the current holder ranks last, and the others rank clockwise starting after the holder. The first of them wins.</li>
+    </ul>
+
+    <h3>⚔️ Action Phase</h3>
+    <ul>
+      <li><strong>The initiative holder decides who activates first</strong> (themselves or any other player). Then players take turns <strong>clockwise</strong>.</li>
+      <li>On your turn to activate, spend 1 Order Token (or a Command Token) to activate a model, or pass. Passing is not permanent: you can activate on a later turn in the same phase.</li>
+      <li><strong>The phase ends when every player still in the game passes in a row.</strong></li>
+      <li><strong>Reactions.</strong> If several players want to react to the same thing, the players who are not active go first, clockwise from the active player, then the active player. Each Reaction resolves fully before the next.</li>
+      <li><strong>The Bouncer</strong> and other cards played before any model activates are offered clockwise from the initiative holder.</li>
+    </ul>
+
+    <h3>👊 Combat</h3>
+    <ul>
+      <li>Any player may attack any enemy model. A model may be engaged with enemies belonging to different players; a Fist Fight picks one of them.</li>
+      <li><strong>Retaliation.</strong> Every enemy the moving model was engaged with makes a free Fist Fight, one at a time, <strong>clockwise starting with the player after the mover's owner</strong>. If the mover is KO'd, the rest are cancelled.</li>
+      <li>You still may not shoot a model you are engaged with. Shooting someone else provokes Retaliation from everyone engaging you.</li>
+      <li>"Enemy" in an area effect means every enemy model, whatever squad it belongs to.</li>
+    </ul>
+
+    <h3>🃏 "Opponent" on cards</h3>
+    <div class="tb-wrap"><table><thead><tr><th>Card text</th><th>Rule</th></tr></thead><tbody>
+      <tr><td><strong>"enemy"</strong></td><td>any model not in your squad (in 2v2: not on your team)</td></tr>
+      <tr><td><strong>"opponent" on a card you play that targets someone</strong> (The Bouncer)</td><td>choose one opponent</td></tr>
+      <tr><td><strong>"opponent" as a trigger</strong> (Slick Vince's I'll Have That, That's My Card)</td><td>any opponent's Gear card</td></tr>
+      <tr><td><strong>Didn't See That Coming</strong></td><td>the owner of the targeted model cannot play Reactions</td></tr>
+      <tr><td><strong>Cut Off</strong></td><td>unchanged, but only against an opponent's card</td></tr>
+    </tbody></table></div>
+
+    <h3>🏆 Scoring, Elimination and Winning (free-for-all)</h3>
+    <p><strong>Scoring.</strong> Unchanged: a Prize is 3, an enemy BB is 3, a Brute is 2, a Scrapper is 1.</p>
+    <ul>
+      <li>KO points go to the player whose attack or card effect took the model to 0 (the last blow).</li>
+      <li>If a player's own effect KOs their own model, <strong>every other player still in the game</strong> scores its value.</li>
+    </ul>
+    <p><strong>Prizes.</strong> In the End Phase, an unengaged model within 1" of a Prize Token claims it. If unengaged models of two or more players are within 1" of the same token, it is contested: nobody claims it and it stays on the table.</p>
+    <p><strong>Elimination.</strong> A player with no models left is out: discard their hand, and they take no more turns. An eliminated player cannot win.</p>
+    <div class="box box-pink"><div class="box-title">⚡ Immediate win</div><p>When only one squad is left, that player wins immediately. If the last squads are wiped out at the same moment, there is no immediate win: those players score normally, then apply the tiebreakers.</p></div>
+    <div class="box box-yellow"><div class="box-title">🏆 After 4 turns</div><p>The player with the most points wins, counting only players who are not eliminated. Tiebreakers, in order: whose BB is still alive; whose BB has more Blood; if still tied, a draw.</p></div>
+
+    <h3 id="twovtwo">🤝 2v2: Team Play</h3>
+    <p>Four players, two teams of two.</p>
+    <ul>
+      <li><strong>Teams.</strong> Partners sit on <strong>opposite edges</strong> (South + North against West + East), or, with the corner start, on <strong>diagonal corners</strong> (SW + NE against NW + SE). Going clockwise, the teams then alternate: A, B, A, B.</li>
+      <li><strong>Your own squad.</strong> Each player has their own squad, hand, Order Tokens, Command Token and Big Bozza. Partners may talk freely but may not show each other their cards.</li>
+      <li><strong>Initiative belongs to the team.</strong> On Turn 1, each team rolls one d20. In Tip the Barman, each team makes <strong>one bid</strong>, from either partner's hand. On a tie, the team that did not hold initiative wins. The team holding initiative decides which player activates first; play then goes clockwise.</li>
+      <li><strong>Partners are not enemies.</strong> You never attack, engage or retaliate against your partner's models. Partners' models do not contest a Prize: if only partners are within 1" of a token, the team claims it. A Prize is contested only when models of both teams are within 1".</li>
+      <li><strong>Friendly means your own squad.</strong> Abilities and cards that help friendly models (Gang Up, Rally the Crew, Med Kit and so on) only affect your own squad. Partners cannot spend each other's tokens or play each other's cards.</li>
+      <li><strong>Friendly fire</strong> happens only where a card already says "friend or foe" (the Ashtray's splash). If your partner's model is KO'd this way, the other team scores it.</li>
+      <li><strong>Scoring is pooled.</strong> A team's score is the sum of both partners' points. KO points go to the killer's team.</li>
+      <li><strong>Elimination.</strong> A player whose squad is wiped out is out, but their partner plays on alone, and their points stay in the team's score. A team is eliminated when both of its squads are wiped out; the other team then wins immediately.</li>
+      <li><strong>After 4 turns.</strong> The team with the most pooled points wins. Tiebreakers, in order: more Big Bozzas still alive; more total Blood on living Big Bozzas; if still tied, a draw.</li>
+    </ul>
+  </div>
+
+  <!-- 14 QUICK REFERENCE -->
+  <div class="section" id="quickref">
+    <div class="section-header"><span class="section-number">14</span><div class="section-rule"></div></div>
     <h2>Quick Reference</h2>
-    <p>The printable companion is the <a href="QuickRef.html">Core Quick Reference</a>. This summary matches it. The full Gear list, with every Order and Reaction card, is in Section 10 — that list is the source of truth for card text.</p>
+    <p>The printable companion is the <a href="QuickRef.html">Core Quick Reference</a>. This summary matches it. Four-player free-for-all and 2v2 are in <a href="#fourplayer">Four-Player Games</a>. The full Gear list, with every Order and Reaction card, is in Section 10 — that list is the source of truth for card text.</p>
     <div class="two-col">
       <div>
         <h3>Activation</h3>
@@ -723,7 +847,7 @@ td em{color:#555;font-size:13px;font-weight:400;}
           <tr><td><strong>Get Out of My Way</strong></td><td>Any activation, yours or your opponent's</td></tr>
           <tr><td><strong>BB ability</strong></td><td>Is your Action that activation. Signature once per turn at its printed timing</td></tr>
           <tr><td><strong>Gang Up</strong></td><td>Primary Fist Fight only</td></tr>
-          <tr><td><strong>Contested Prize</strong></td><td>Both sides have an unengaged model within 1" — nobody claims it</td></tr>
+          <tr><td><strong>Contested Prize</strong></td><td>Unengaged models of two or more players (in 2v2: teams) within 1" — nobody claims it</td></tr>
           <tr><td><strong>Shoe Combo</strong></td><td>Play one shoe, discard the other — move 8" total</td></tr>
           <tr><td><strong>Palmed Card</strong></td><td>One later friendly activation this turn, even an Order card. Replaces that buff slot. Discard if unused at the End Phase</td></tr>
           <tr><td><strong>No activation cap</strong></td><td>Order Tokens plus Command Tokens stack. Colonel + a Brute can reach four. Watch it</td></tr>
@@ -734,7 +858,7 @@ td em{color:#555;font-size:13px;font-weight:400;}
 
   <!-- 14 TUNING DIALS -->
   <div class="section" id="dials">
-    <div class="section-header"><span class="section-number">14</span><div class="section-rule"></div></div>
+    <div class="section-header"><span class="section-number">15</span><div class="section-rule"></div></div>
     <h2>Tuning Dials <span class="status st-untested">Playtest appendix</span></h2>
     <p>Levers for the table, not secret rules. Heavy Hitter and Thick-Skinned are <strong>core</strong> now. Reach for a dial only if the problem actually shows up, and don't stack several at once.</p>
     <div class="two-col">
@@ -761,8 +885,18 @@ td em{color:#555;font-size:13px;font-weight:400;}
 
   <!-- 15 CHANGELOG -->
   <div class="section" id="changelog">
-    <div class="section-header"><span class="section-number">15</span><div class="section-rule"></div></div>
-    <h2>What's New in v9.2</h2>
+    <div class="section-header"><span class="section-number">16</span><div class="section-rule"></div></div>
+    <h2>What's New in v9.3</h2>
+    <p>v9.3 adds four-player games: free-for-all and 2v2, on a 30" square. The two-player game is the same, except three lines now cover every player count. The full text is in <a href="#fourplayer">Four-Player Games</a>.</p>
+    <div class="two-col">
+      <div>
+        <div class="box box-pink"><div class="box-title">👥 Four players</div><p>A <strong>30" × 30"</strong> square, one player per edge (or an optional corner start). Five Prize Tokens. The game still lasts 4 turns. Free-for-all: last squad standing, or most points. 2v2: partners sit opposite (or on diagonal corners), share a score, and are not enemies.</p></div>
+      </div>
+      <div>
+        <div class="box box-teal"><div class="box-title">📖 Lines that now cover every player count</div><p>A turn is shared by <strong>all players</strong>. The game lasts 4 turns or until one squad (in 2v2: one team) is fully KO'd. A Prize is contested when unengaged models of two or more players (in 2v2: teams) are within 1" of it.</p></div>
+      </div>
+    </div>
+    <h3>What's New in v9.2</h3>
     <p>v9.2 is the v9.1 book with the Brute fix, the Big Bozza rebalance, and a pass to make every page say the same thing. Gear cards were not retuned.</p>
     <div class="two-col">
       <div>
@@ -777,7 +911,7 @@ td em{color:#555;font-size:13px;font-weight:400;}
   </div>
 
   <div class="ornament-divider" style="padding:40px 0 10px;">⭐ 🍺 💥 🍺 ⭐</div>
-  <div style="text-align:center;padding-bottom:24px;"><p style="font-family:'Bangers',cursive;font-size:16px;letter-spacing:.2em;color:rgba(0,0,0,.4);text-transform:uppercase;">Tavern Brawl v9.2 — The table already has everything you need.</p></div>
+  <div style="text-align:center;padding-bottom:24px;"><p style="font-family:'Bangers',cursive;font-size:16px;letter-spacing:.2em;color:rgba(0,0,0,.4);text-transform:uppercase;">Tavern Brawl v9.3 — The table already has everything you need.</p></div>
 </div>
 
 <script>
