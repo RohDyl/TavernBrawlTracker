@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Tavern Brawl">
 <meta name="theme-color" content="#111111">
-<title>Tavern Brawl Tracker — v9.2</title>
+<title>Tavern Brawl Tracker — v9.3</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@700;900&display=swap');
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;touch-action:manipulation;}
@@ -288,7 +288,7 @@ body{width:100%;height:100vh;height:100dvh;overflow:hidden;background:#111;font-
   function showToast(msg){const c=document.getElementById('toast-c'),t=document.createElement('div');t.className='toast';t.textContent=msg;c.appendChild(t);setTimeout(()=>t.remove(),1900);}
 
   function render(){const a=document.getElementById('app');if(S.screen==='welcome')a.innerHTML=rWelcome();else if(S.screen==='setup')a.innerHTML=rSetup();else if(S.screen==='game')a.innerHTML=rGame();else if(S.screen==='end')a.innerHTML=rEnd();attach();}
-  function rWelcome(){return `<div class="welcome"><div class="welcome-icon">🍺</div><div class="welcome-title">TAVERN<br>BRAWL</div><div class="welcome-sub">v9.2 · BLOOD · ORDERS · SCORE</div><button class="btn-main" id="btn-go-setup">START GAME</button></div>`;}
+  function rWelcome(){return `<div class="welcome"><div class="welcome-icon">🍺</div><div class="welcome-title">TAVERN<br>BRAWL</div><div class="welcome-sub">v9.3 · BLOOD · ORDERS · SCORE</div><button class="btn-main" id="btn-go-setup">START GAME</button></div>`;}
 
   function rSetup(){
     const pi=S.sp,p=S.players[pi],valid=p.bbIdx!==null,last=pi===1;
@@ -310,7 +310,7 @@ body{width:100%;height:100vh;height:100dvh;overflow:hidden;background:#111;font-
     const crewList = sq?`<div class="squad-list">${sq}</div><div class="hint">🎨 Tap a colour dot to change a unit's colour</div>`:`<div style="text-align:center;color:#bbb;font-size:11px;font-weight:700;padding:4px 0">Add your crew below</div>`;
     const crewSection=`<div class="sbox"><div class="sbox-head">👥 ADD CREW — 4 POINTS</div><div class="sbox-body">${addControls}${crewList}</div></div>`;
 
-    return `<div class="setup"><div class="setup-head"><h1>TAVERN BRAWL</h1><div class="sub">v9.2 · BUILD YOUR SQUAD</div></div><div class="setup-body"><div class="pdots"><div class="pdot${S.sp>0?' done':' act'}"></div><div class="pdot${S.sp===1?' act':''}"></div></div><div class="sbox"><div class="sbox-head">👤 PLAYER ${pi+1} NAME</div><div class="sbox-body"><input class="name-inp" type="text" value="${p.name}" placeholder="Enter name..." data-a="setname" data-pi="${pi}" maxlength="14"></div></div>${bbSection}${crewSection}</div><div class="setup-foot"><button class="btn-main" id="btn-nxt" ${!valid?'disabled':''}>${last?'🍺 START BRAWL!':'NEXT PLAYER →'}</button></div></div>`;
+    return `<div class="setup"><div class="setup-head"><h1>TAVERN BRAWL</h1><div class="sub">v9.3 · BUILD YOUR SQUAD</div></div><div class="setup-body"><div class="pdots"><div class="pdot${S.sp>0?' done':' act'}"></div><div class="pdot${S.sp===1?' act':''}"></div></div><div class="sbox"><div class="sbox-head">👤 PLAYER ${pi+1} NAME</div><div class="sbox-body"><input class="name-inp" type="text" value="${p.name}" placeholder="Enter name..." data-a="setname" data-pi="${pi}" maxlength="14"></div></div>${bbSection}${crewSection}</div><div class="setup-foot"><button class="btn-main" id="btn-nxt" ${!valid?'disabled':''}>${last?'🍺 START BRAWL!':'NEXT PLAYER →'}</button></div></div>`;
   }
 
   function rModel(m,pi,all){
